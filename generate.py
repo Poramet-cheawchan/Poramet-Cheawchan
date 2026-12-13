@@ -35,7 +35,7 @@ def stats():
             ("Commits (1y)", u["contributionsCollection"]["totalCommitContributions"])]
 
 def ascii_art(dark, cols=40, rows=25):
-    img = ImageOps.exif_transpose(Image.open("photo.JPEG")).convert("L")
+    img = ImageOps.exif_transpose(Image.open("photo.jpeg")).convert("L")
     img = ImageOps.autocontrast(ImageOps.fit(img, (384, 500))).resize((cols, rows))
     chars = " .:-=+*#%@"
     if not dark:
