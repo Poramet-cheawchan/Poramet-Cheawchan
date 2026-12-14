@@ -8,12 +8,14 @@ USER = os.environ.get("GITHUB_REPOSITORY_OWNER", "your-username")
 INFO = [
     ("OS", "Windows 11, Android"),
     ("IDE", "VS Code"),
-    ("Languages.Programming", "Python, Java"),
+    ("Languages.Programming", "Python, Java ,sql"),
+    ("Languages.computer", "HTML, css "),
     ("Languages.Real", "Thai, English"),
-    ("Hobbies", "Gaming"),
-    ("- Contact", ""),
-    ("Email", "you@example.com"),
-    ("Discord", "yourname"),
+    ("Hobbies", "Game Modding"),
+    ("- Contact", "----------------------"),
+    ("Email", "porametcheawchan@gmail.com"),
+    ("Discord", "nasdaq02_00295"),
+    ("Discord", "nasdaq02_00295"),
 ]
 
 def stats():
